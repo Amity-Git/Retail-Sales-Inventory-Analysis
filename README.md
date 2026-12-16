@@ -42,9 +42,10 @@ This project analyzes a six-month FMCG retail dataset covering January to June 2
 - Excel workbook – Cleaned dataset and analysis.
 - SQL file – Queries used for business analysis.
 - Power BI file – Interactive sales and inventory dashboard.
-- https://github.com/Amity-Git/Retail-Sales-Inventory-Analysis/blob/main/FMCG_Sales_Inventory_Dashboard%20yyuuuu.png
+## 📊 Power BI Dashboard
 
+![FMCG Sales and Inventory Dashboard](./FMCG_Sales_Inventory_Dashboard.png)
 ## Conclusion
 This project demonstrates how Excel, SQL and Power BI can be combined to transform retail data into meaningful business insights that support sales monitoring, inventory planning and informed decision-making.
 
-**Note:** This is a sample case study using synthetic data, not actual company sales records.
+
