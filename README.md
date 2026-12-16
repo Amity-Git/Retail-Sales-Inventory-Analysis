@@ -44,7 +44,7 @@ This project analyzes a six-month FMCG retail dataset covering January to June 2
 - Power BI file – Interactive sales and inventory dashboard.
 ## 📊 Power BI Dashboard
 
-![FMCG Sales and Inventory Dashboard](./FMCG_Sales_Inventory_Dashboard.png)
+![FMCG Sales and Inventory Dashboard](./FMCG_Sales_Inventory_Dashboard%20yyuuuu.png)
 ## Conclusion
 This project demonstrates how Excel, SQL and Power BI can be combined to transform retail data into meaningful business insights that support sales monitoring, inventory planning and informed decision-making.
 
